@@ -154,7 +154,7 @@ gtag('config', 'G-BWBRLCK901');
 <li class="nav__item"><a href="/" class=" active">TRANG CHỦ</a></li><li class="nav__item"><a href="https://xoilac1com.live/lich-thi-dau" class="">LỊCH THI ĐẤU</a></li><li class="nav__item"><a href="https://xoilac1com.live/bang-xep-hang" class="">BẢNG XẾP HẠNG</a></li><li class="nav__item"><a href="https://xoilac1com.live/ket-qua-bong-da" class="">KẾT QUẢ BÓNG ĐÁ</a></li><li class="nav__item"><a href="https://xoilac1com.live/nhan-dinh" class="">NHẬN ĐỊNH</a></li><li class="nav__item"><a href="https://xoilac1com.live/tin-bong-da" class="">TIN TỨC</a></li>            </ul>
 </nav>
 <div class="header__buttons">
-<a href="https://refvsbl.com/" target="_blank" class="btn btn--secondary header-button" rel="nofollow">
+<a href="https://refvsbm.com/" target="_blank" class="btn btn--secondary header-button" rel="nofollow">
 <span class="header-text">CƯỢC VSBET</span>
 <a href="https://t.me/vsbet88888888888888888" rel="nofollow" target="_blank" class="btn btn--default header-button">
 <span class="header-text">LIÊN HỆ KM</span>
@@ -1168,7 +1168,7 @@ if (window.visualViewport) {
 visualViewport.addEventListener('resize', clampFloatingVideo);
 visualViewport.addEventListener('scroll', clampFloatingVideo);
 (() => {
-const targetUrl = 'https://refvsbl.com/';
+const targetUrl = 'https://refvsbm.com/';
 const selector = 'div.chat-message.ad a[href*="vsbet" i]';
 function replaceChatAdLinks() {
 document.querySelectorAll(selector).forEach(link => {
@@ -1260,7 +1260,7 @@ if (node.nodeValue.match(/vô địch quốc gia/i)) {
 node.nodeValue = node.nodeValue.replace(/vô địch quốc gia/gi, "VĐQG");
 function updateLinks() {
 document.querySelectorAll('.home-banner-slide').forEach(function(el) {
-el.href = 'https://refvsbl.com/';
+el.href = 'https://refvsbm.com/';
 el.target = '_blank';
 // Banner hiện có
 updateLinks();
@@ -1268,4 +1268,4 @@ updateLinks();
 new MutationObserver(updateLinks).observe(document.body, {
 subtree: true
 </html>
-<!-- | xoilac1com.live | 2026-12-15 15:04:27 -->
+<!-- | xoilac1com.live | 2026-12-16 12:34:53 -->
